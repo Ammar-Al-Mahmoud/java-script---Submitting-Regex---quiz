@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/5cd3c2f996.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <form action="" method="post" id="myForm">
+            <h1>Responsive contact us form</h1>
+            <div class="input-box">
+                <input type="text" name="firstname" id="firstname" tabindex="1" required autofocus>
+                <label for="firstname">first name</label>
+            </div>
+            <div class="input-box">
+                <input type="text" name="lastname" id="lastname" tabindex="2" required>
+                <label for="lastname">last name</label>
+            </div>
+            <div class="input-box">
+                <input type="email" name="email" id="email" tabindex="3" required>
+                <label for="email">email address</label>
+            </div>
+            <div class="input-box">
+                <input type="url" name="website" id="website" tabindex="4" required>
+                <label for="website">website name</label>
+            </div>
+            <div class="input-box" style="width: 100%;">
+                <textarea name="message" id="message" rows="2"></textarea>
+                <label for="message">write your message</label>
+            </div>
+            <div class="btn">
+                <button type="submit">submit</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

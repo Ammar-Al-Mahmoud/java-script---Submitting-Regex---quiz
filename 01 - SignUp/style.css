@@ -1,0 +1,32 @@
+.container{
+    background: linear-gradient(45deg, var(--main), var(--w));
+}
+
+.container form{
+    max-width: 700px;
+}
+
+form h2{
+    width: 100%;
+    text-align: center;
+    color: var(--main);
+}
+
+form .input-box{
+    width: 300px;
+}
+
+form .input-box input,
+form .input-box textarea{
+    width: 100%; 
+    font-size: 18px;
+    padding: 5px;
+    border: 2px solid var(--main);
+    outline: none;
+    border-radius: 10px;
+    resize: none;
+}
+
+form button{
+    width: 100%;
+}

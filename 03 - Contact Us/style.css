@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: all 0.3s;
+}
+
+:root{
+    --main: #49ccf7;
+    --sub: #8a2be2;
+    --w: #fff;
+}
+
+.container{
+    width: 100%;
+    background: linear-gradient(to right, var(--main), var(--sub));
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+.container form{
+    background-color: var(--w);
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 700px;
+}
+
+.container form h1{
+    background: -webkit-linear-gradient(right, var(--sub), var(--main), var(--sub));
+    background-clip: text;
+    color: transparent;
+    text-transform: capitalize;
+}
+
+.input-box{
+    width: 300px;
+    position: relative;
+}
+
+.input-box input,
+.input-box textarea{
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid gray;
+    outline: none;  
+    resize: none;
+    padding: 3px;
+    font-size: 18px;
+}
+
+.input-box label{
+    position: absolute;
+    top: 0;
+    left: 0;
+    user-select: none;
+    pointer-events: none;
+    text-transform: capitalize;
+}
+
+.input-box input:focus ~ label,
+.input-box textarea:focus ~ label
+{
+    top: -16px;
+    color: var(--main);
+}
+
+.input-box input:focus,
+.input-box textarea:focus{
+    border-bottom: 1px solid var(--main);
+}
+
+.btn{
+    width: 100%;
+}
+
+.btn button{
+    padding: 10px;
+    min-width: 140px;
+    border: none;
+    background: linear-gradient(to right, var(--main), var(--sub));
+    color: var(--w);
+    font-size: 18px;
+    text-transform: uppercase;
+}

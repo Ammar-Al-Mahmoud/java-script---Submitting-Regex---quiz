@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.3s;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root{
+    --main: #5c1769;
+    --sub: #a429bc;
+    --w: #fff;
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--sub);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box {
+    width: 360px;
+}
+
+.container .box h1{
+    background-color: var(--main);
+    padding: 20px;
+    border-radius: 5px 5px 0 0;
+    color: var(--w);
+    text-transform: capitalize;
+}
+
+.container .box form{
+    background-color: var(--w);
+    padding: 40px 25px;
+    display: grid;
+    gap: 20px;
+    border-radius: 0 0 7px 7px;
+}
+
+.input-box{
+    width: 100%;
+    position: relative;
+    border: 2px solid gray;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.input-box input{
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 1.2em;
+}
+
+.input-box .fa-solid{
+    position: absolute;
+    right: 15px;
+    top: 12px;
+    color: gray;
+    font-size: 20px;
+}
+
+form button{
+    background-color: var(--main);
+    color: var(--w);
+    border-radius: 7px;
+    font-size: 18px;
+    padding: 8px;
+    border: none;
+    min-width: 120px;
+    margin-right: 10px;
+}
+
+form a{
+    text-decoration: none;
+    color: var(--sub);
+    font-weight: 600;
+}

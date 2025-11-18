@@ -1,0 +1,51 @@
+.container{
+    background: url(06.jpg) center no-repeat;
+    background-size: cover;
+}
+
+.box{
+    background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.3));
+    backdrop-filter: blur(2px);
+    display: grid;
+    gap: 15px;
+    padding-top: 0;
+}
+
+.box img{
+    width: 100px;
+    margin: 0 auto;
+    margin-top: -50px;
+}
+
+.box h1{
+    text-align: center;
+    color: var(--main);
+    -webkit-text-stroke: 0.7px var(--w);
+}
+
+.box .input-box{
+    display: grid;
+}
+
+.box .input-box label{
+    color: var(--w);
+    padding-left: 10px;
+    text-transform: capitalize;
+}
+
+.box .input-box input{
+    outline: none;
+    font-size: 20px;
+    border: 2px solid transparent;
+    padding: 8px 16px;
+    background-color: rgba(255,255,255,0.3);
+    border-radius: 30px;
+    color: var(--w);
+    margin-top: 5px;
+    text-transform: lowercase !important;
+    width: 100%;
+}
+
+.box a{
+    text-align: center;
+}
